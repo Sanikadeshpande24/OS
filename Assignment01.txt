@@ -1,0 +1,115 @@
+Q1:List directory contents date-wise sorted:
+-> ls -t 
+
+Q2:List directory contents size-wise sorted:
+-> ls -S 
+
+Q3:List directory contents along with their inode number:
+-> ls -i 
+
+Q4:List the contents of the subdirectory:
+
+-> ls -R (recursively) or ls [subdirectory_name] 
+
+Q5: Create a file, write your surname and name in it and save.
+
+->touch Kushwaha.txt
+
+i. now open the same file and add your address in it and save.
+
+-> cat > Kushwaha.txt
+
+Address: Dabouli west Kanpur Nagar
+
+-> Ctrl + D for Save the file
+
+ii. reopen the same file and check your name and address in it.
+
+-> cat Kushwaha.txt
+
+Q6: how to change the time stamp of file (man touch)
+
+-> touch -d "2026-03-23 00:00:00" Kushwaha.txt
+
+Question 7: 
+
+-> mkdir one
+-> cd one
+-> touch 1.txt 11.txt 111.txt
+-> mkdir two
+-> cd two
+-> touch 2.txt 22.txt 222.txt
+-> mkdir three
+-> cd three
+-> touch 3.txt 33.txt 333.txt
+-> mkdir four
+-> cd four
+-> touch 4.txt 44.txt 444.txt
+-> mkdir five
+-> cd five
+-> touch 5.txt 55.txt 555.txt
+-> cd ~
+
+Q8. Considering above directory structure , Do following operations :
+
+i. list the directory contents of directory named "five" from current directory (i.e. home directory).
+
+-> ls one/two/three/four/five
+
+ii. write your name in a file named "44.txt" of directory "four" from current directory.
+
+-> cat > one/two/three/four/44.txt
+
+iii. remove the file named "555.txt" from directory "five" from current directory.
+
+-> rm one/two/three/four/five/555.txt
+
+to view file is remove or not
+-> ls one/two/three/four/five
+
+iv. change directory to five ( i.e. cd one/two/three/four/five/ ).
+
+-> Cd one/two/three/four/five
+
+v. write your course name in file named "3.txt" which resides in directory "three" from current directory (i.e. five).also read the same file.
+
+For Write
+-> cat > one/two/three/3.txt
+
+vi. list the contents of directory "two" from current directory (i.e. five).
+
+-> ls one/two
+
+vii. remove file named "222.txt" which belongs to directory "two" from current directory (i.e. five)
+
+-> rm one/two/222.txt
+
+viii. now change the directory to "one"
+
+-> cd ~/one
+
+ix. remove all files only from directory named "five" from current directory (i.e. one)
+
+-> rm two/three/four/five/*
+
+x. remove directory named "five" from current directory (i.e. one)
+
+-> two/three/four/five
+
+xi. remove whole directory named "four" from current directory (i.e. one)
+
+-> rm -r two/three/four
+
+xii. change to your home directory.
+
+-> cd ~
+
+9. change the time stamp of file named "3.txt" which resides in directory named "three".(man touch)
+
+touch Documents/one/two/three/3.txt
+
+
+
+
+
+
